@@ -1,0 +1,1 @@
+[Bridge Torch](https://www.codeproject.com/Articles/804991/Bridge-Crossing-Puzzles-Optimal-Strategy)
