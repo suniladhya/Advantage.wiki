@@ -1,4 +1,4 @@
-# Functional Programming
+# [Functional Programming](https://en.wikipedia.org/wiki/XMLHttpRequest)
 Asynchronous programming lead to the Unpredictability of order in which the data passes through application. 
 
 *Hence having a more functional paradigm would help to resolve the situation*
@@ -8,7 +8,7 @@ You want your application to be more predictable, but the scaling up of applicat
 ## Hence comes the *Rise of the promises*
 Promise came to existence to solve the problems we have with XHRS.
 
-XHRs came to save us from call back hell.
+[XHRs](https://en.wikipedia.org/wiki/XMLHttpRequest) came to save us from call back hell.
 
 _**PROMISE**_ Increase => _**CALLBACK**_ Increase 
 
