@@ -22,3 +22,21 @@ _AND..._
 **http.get('api/json') returns a promise**
 
 [formSubmit](https://stackoverflow.com/questions/43197902/angular2-submitting-form-values)
+
+promise:
+
+having one pipeline
+usually only use with async data return
+not easy to cancel
+observable:
+
+are cancellable
+are retriable by nature such as retry and retryWhen
+stream data in multiple pipelines
+having array-like operations like map, filter etc
+can be created from other sources like events
+they are functions, which could be subscribed later on
+Also, I've created the graphical image for you below to show the differences visually:
+
+[Promises and Observables](https://stackoverflow.com/questions/37364973/what-is-the-difference-between-promises-and-observables) image
+![](https://i.stack.imgur.com/Ewn3b.png)
