@@ -13,3 +13,7 @@ Whenever there is any section getting repeated, put it into a new method.
 My suggestion Rejected by the 
 
 mismatch in the thoughts, Reveal it and solve it.
+
+Leaving for Better Opportunity.
+
+Looking for a Environment where it is focused to create more values rather than 
