@@ -56,7 +56,11 @@ When it comes to the communication of Angular Components, which are in Parent-Ch
 Learn more about Top 5 Skills That Make You A Sure Shot Programmer
 
 ### What is ng-content Directive? 
-The HTML elements like p (paragraph) or h1 (heading) have some content between the tags. For example, <p>this is a paragraph</p> and <h1>this is a heading</h1>. Now, similar to this, what if we want to have some custom text or content between the angular tags like  <app-tax>some tax-related content</app-tax> This will not work the way it worked for HTML elements.  Now, in such cases, the <ng-content> tag directive is used. 
+The HTML elements like p (paragraph) or h1 (heading) have some content between the tags. For example, 
+<p>this is a paragraph</p> and 
+<h1>this is a heading</h1>. 
+
+Now, similar to this, what if we want to have some custom text or content between the angular tags like  <app-tax>some tax-related content</app-tax> This will not work the way it worked for HTML elements.  Now, in such cases, the <ng-content> tag directive is used. 
 
 ### What does a router.navigate do?
 When we want to route to a component we use router.navigate.  Syntax: this.router.navigate([‘/component_name’]); 
@@ -85,61 +89,63 @@ Any activity (button click, mouse click, mouse hover, mouse move, etc) of a user
 ### What is a RouterOutlet?
 RouterOutlet is a substitution for templates rendering the components. In other words, it represents or renders the components on a template at a particular location. 
 
-15. Explain the usage of {{}}?
+### Explain the usage of {{}}?
 The set of brackets {{}} when used with an HTML tag, represent data from a component. For example, on a HTML page which has <h1>{{variableName}}</h1>, here the ‘variableName’ is actually typescript (component) data representing its value on the template; i.e., HTML. This entire concept is called String Interpolation. 
 
-You may also like: Other Programming workshops
-
-16. In how many ways the Data Binding can be done?
+### In how many ways the Data Binding can be done?
 Data Binding happens between the HTML (template) and typescript (component). Data binding can be done in 3 ways:
 
 (i) Property Binding (ii) Event Binding (iii) Two-Way Data Binding. 
 
 17. What is the sequence of Angular Lifecycle Hooks?
-OnChange()  -  OnInit()  -  DoCheck()  -  AfterContentInit()  -  AfterContentChecked()  -  AfterViewInit()  -  AfterViewChecked()  -  OnDestroy(). 
+OnChange()  -  
+OnInit()  -  
+DoCheck()  -  
+AfterContentInit()  -  
+AfterContentChecked()  -  
+AfterViewInit()  -  
+AfterViewChecked()  -  
+OnDestroy(). 
 
-18. What is the purpose of using package.json in the angular project?
+### What is the purpose of using package.json in the angular project?
 With the existence of package.json, it will be easy to manage the dependencies of the project. If we are using typescript in the angular project then we can mention the typescript package and version of typescript in package.json.
 
-19. How is SPA (Single Page Application) technology different from the traditional web technology? 
+### How is SPA (Single Page Application) technology different from the traditional web technology? 
 In traditional web technology, the client requests for a web page (HTML/JSP/asp) and the server sends the resource (or HTML page), and the client again requests for another page and the server responds with another resource. The problem here is a lot of time is consumed in the requesting/responding or due to a lot of reloading. Whereas, in the SPA technology, we maintain only one page (index.HTML) even though the URL keeps on changing. 
 
-20. What is Component in Angular Terminology? 
+### What is Component in Angular Terminology? 
 A web page in Angular has many components involved in it. A Component is basically a block in which the data can be displayed on HTML using some logic usually written in typescript. 
 
-21. What are ngModel and how do we represent it? 
+### What are ngModel and how do we represent it? 
 ngModel is a directive which can be applied on a text field. This a two-way data binding. ngModel is represented by [()] 
 
-22. What does a Subscribe method do in Angular 4? 
+### What does a Subscribe method do in Angular 4? 
 It is a method which is subscribed to an observable. Whenever the subscribe method is called, an independent execution of the observable happens.  
 
-23. Differentiate between Observables and Promises.
+### Differentiate between Observables and Promises.
 Observables are lazy, which means nothing happens until a subscription is made. Whereas Promises are eager; which means as soon as a promise is created, the execution takes place. Observable is a stream in which passing of zero or more events is possible and the callback is called for each event. Whereas, promise handles a single event. 
 
-icon icon
-
- 
-24. What is an AsyncPipe in Angular? 
+### What is an AsyncPipe in Angular? 
 When an observable or promise returns something, we use a temporary property to hold the content. Later, we bind the same content to the template. With the usage of AsyncPipe, the promise or observable can be directly used in a template and a temporary property is not required. 
 
-25. Explain Authentication and Authorization.
+### Explain Authentication and Authorization.
 Authentication: The user login credentials are passed to an authenticate API (on the server). On the server side validation of the credentials happens and a JSON Web Token (JWT) is returned. JWT is a JSON object that has some information or attributes about the current user.  Once the JWT is given to the client, the client or the user will be identified with that JWT.
 
 Authorization: After logging in successfully, the authenticated or genuine user does not have access to everything. The user is not authorized to access someone else’s data,  he/she is authorized to access some data.  
 
-26. What is AOT Compilation?
+### What is AOT Compilation?
 Every angular application gets compiled internally. The angular compiler takes javascript code, compiles it and produces javascript code again. Ahead-of-Time Compilation does not happen every time or for every user, as is the case with Just-In-Time (JIT) Compilation. 
 
-27. What is Redux? 
+### What is Redux? 
 It is a library which helps us maintain the state of the application. Redux is not required in applications that are simple with the simple data flow, it is used in Single Page Applications that have complex data flow. 
 
-28. What are the Pipes? 
+### What are the Pipes? 
 This feature is used to change the output on the template; something like changing the string into uppercase and displaying it on the template. It can also change Date format accordingly. 
 
-29. Differentiate between ng-Class and ng-Style.
+### Differentiate between ng-Class and ng-Style.
 In ng-Class, loading of CSS class is possible; whereas, in ng-Style we can set the CSS style. 
 
-30. Why Typescript with Angular? 
+### Why Typescript with Angular? 
 Typescript is a superset of Javascript. Earlier, Javascript was the only client-side language supported by all browsers. But, the problem with Javascript is, it is not a pure Object Oriented Programming Language. The code written in JS without following patterns like Prototype Pattern becomes messy and finally leading to difficulties in maintainability and reusability. Instead of learning concepts (like patterns) to maintain code, programmers prefer to maintain the code in an OOP approach and is made available with a programming language like Typescript was thus developed by Microsoft in a way that it can work as Javascript and also offer what javascript cannot ie; 
 
 pure OOPS as Typescript offers concepts like Generics, Interfaces and Types (a Static Typed Language) which makes it is easier to catch incorrect data types passing to variables.
