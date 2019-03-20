@@ -17,3 +17,5 @@ mismatch in the thoughts, Reveal it and solve it.
 Leaving for Better Opportunity.
 
 Looking for a Environment where it is focused to create more values rather than 
+
+For Better career Opportunity. Some times I feel we can fine tune the codes before moving to production.
