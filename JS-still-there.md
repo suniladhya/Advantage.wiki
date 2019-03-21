@@ -1,4 +1,9 @@
 [Js Tut](https://www.tutorialrepublic.com/javascript-tutorial/javascript-event-listeners.php)
+
+[Toptal](https://www.toptal.com/javascript/interview-questions)
+
+[No Local Storage](https://www.rdegges.com/2018/please-stop-using-local-storage/)
+
 Cookies max size allowed => 4 KB
 Disadvantage of Cookies: Need a web server to generate.
 
