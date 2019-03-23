@@ -19,3 +19,21 @@ Leaving for Better Opportunity.
 Looking for a Environment where it is focused to create more values rather than 
 
 For Better career Opportunity. Some times I feel we can fine tune the codes before moving to production.
+
+
+What is Your Weakness:
+
+Sometimes i don't have great attention to detail.Pros, let me execute a task fast manner. But sometimes leads to careless mistakes. So I make sure to always have some one else double check my work.
+
+Any Questions:
+
+May i know about the project here.
+It is a development project or a support project?
+
+What brought you to this company? what has been most challenging to you.
+
+
+How is the Hierarchy goes here?
+How is a normal day 2 day life in here.
+
+Ratio of testers to developers to program managers. 
