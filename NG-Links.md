@@ -6,7 +6,7 @@
 
 Typescript Compiler
 
-dependencies vs dev dependency
+### dependencies vs dev dependency
 
 Dependencies to find the libraries a application needs to run.
 Additional dependencies needed for development
@@ -17,3 +17,6 @@ tsconfig.json:
 To complie the typescript.
 Typescript is transpiles to javascript
 
+### What Is RouterLinkActive?
+
+The RouterLinkActive is a directive. To add the active CSS class to the element when the associated RouterLink becomes active (visually look like selected anchors). It is also works for both parent and child elements.
