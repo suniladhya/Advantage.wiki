@@ -6,3 +6,11 @@
 
 Typescript Compiler
 
+dependencies vs dev dependency
+
+Dependencies to find the libraries a application needs to run.
+Additional dependencies needed for development
+
+when we type npm install, Dependencies and dev dependencies are installed.
+
+
