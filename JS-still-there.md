@@ -1,8 +1,11 @@
+var vs. let
+
 [Js Tut](https://www.tutorialrepublic.com/javascript-tutorial/javascript-event-listeners.php)
 
 [Toptal](https://www.toptal.com/javascript/interview-questions)
 
 [No Local Storage](https://www.rdegges.com/2018/please-stop-using-local-storage/)
+
 
 Cookies max size allowed => 4 KB
 Disadvantage of Cookies: Need a web server to generate.
@@ -27,3 +30,8 @@ Any JavaScript code on your page can access local storage
 
 
 So session storage are good when want to stare in that particular session.
+
+var vs log
+1. let wont work in a system, if not upgraded in a decade.
+2. Block Scope and function scope.
+3. var gets hoisted to the top of function
