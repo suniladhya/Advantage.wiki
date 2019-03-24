@@ -13,4 +13,7 @@ Additional dependencies needed for development
 
 when we type npm install, Dependencies and dev dependencies are installed.
 
+tsconfig.json:
+To complie the typescript.
+Typescript is transpiles to javascript
 
