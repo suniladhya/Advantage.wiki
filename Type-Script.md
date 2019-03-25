@@ -12,7 +12,8 @@ Typescript is free and open-source programming language developed and maintained
 * To provide a structure that can be reused as data type
 * Can contain property and unimplemented methods
 * Can be implemented to a class
-* can extend a class
+* Can extend a class
+* Multiple interfaces can be implemented by interface
 
 ## Class:
 
