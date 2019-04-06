@@ -2,6 +2,8 @@
 
 [Multithreadind](https://dotnettutorials.net/lesson/multithreading-interview-questions-answers/)
 
+[FirstOrDefault vs. SingleOrDefault](https://www.c-sharpcorner.com/blogs/singleordefault-vs-firstordefault-in-linq)
+
 <table class="math-table">
 <tbody><tr>
 <th style="background-color: #c6ebd9">ref keyword</th>
