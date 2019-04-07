@@ -46,3 +46,9 @@ Angular compiles the Dom Templates and sends the compiled versions to the Browse
 Again the Compiler is not sent to the browser, only the 
 No time is lost in the client compiling the Dom function.
 ![](https://i.ibb.co/M5grnm1/AOT.jpg)
+
+## Pure vs. Impure Piepes
+Pure: Only evaluated when input changes.
+Impure: evaluated on every change detection cycle
+
+Pure are simple, and Impure are complex
