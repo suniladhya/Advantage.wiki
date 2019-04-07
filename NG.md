@@ -40,3 +40,9 @@ Also, I've created the graphical image for you below to show the differences vis
 
 [Promises and Observables](https://stackoverflow.com/questions/37364973/what-is-the-difference-between-promises-and-observables) image
 ![](https://i.stack.imgur.com/Ewn3b.png)
+
+## AOT
+Angular compiles the Dom Templates and sends the compiled versions to the Browser.
+Again the Compiler is not sent to the browser, only the 
+No time is lost in the client compiling the Dom function.
+![](https://i.ibb.co/M5grnm1/AOT.jpg)
