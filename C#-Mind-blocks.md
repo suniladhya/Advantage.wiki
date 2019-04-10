@@ -2,6 +2,26 @@
 | [Multithreadind](https://dotnettutorials.net/lesson/multithreading-interview-questions-answers/)
 | [FirstOrDefault vs. SingleOrDefault](https://www.c-sharpcorner.com/blogs/singleordefault-vs-firstordefault-in-linq)
 | [Abstract Class](http://csharp-video-tutorials.blogspot.com/2013/09/part-3-why-and-when-should-we-use.html)
+| [IEnumerable & IQueryable](https://www.c-sharpcorner.com/UploadFile/a20beb/ienumerable-vs-iqueryable-in-linq/)
+
+## IEnumerable & IQueryable
+* IEnumerable and IQueryable are used for data manipulation in LINQ from the database and collections.
+### Differences
+* IEnumerable
+  * IEnumerable exists in the System.Collections namespace.
+  * IEnumerable is suitable for querying data from in-memory collections like List, Array and so on.
+  * While querying data from the database, IEnumerable executes "select query" on the server-side, loads data in-memory on the client-side and then filters the data. 
+  * IEnumerable is beneficial for LINQ to Object and LINQ to XML queries.
+* IQueryable
+  * IQueryable exists in the System.Linq Namespace.
+  * IQueryable is suitable for querying data from out-memory (like remote database, service) collections.
+  * While querying data from a database, IQueryable executes a "select query" on server-side with all filters.
+  * IQueryable is beneficial for LINQ to SQL queries.
+
+_ "While querying data from a database, IQueryable executes a "select query" on server-side with all filters." , and "While querying data from the database, IEnumerable executes "select query" on the server-side, loads data in-memory on the client-side " here server side still refers DATABASE and client side refers IN MEMORY(execution our CSHARP code)_
+
+_Performance Wise, use IQuerable for remote data sources and IEnumerable for In memory collections _
+
 ## Abstract class
 An abstract class, when want to move the common functionality of 2 or more related classes into a base class and when, we don't want that base class to be instantiated. 
 <table class="math-table">
