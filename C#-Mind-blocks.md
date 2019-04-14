@@ -4,6 +4,14 @@
 | [Abstract Class](http://csharp-video-tutorials.blogspot.com/2013/09/part-3-why-and-when-should-we-use.html)
 | [IEnumerable & IQueryable](https://www.c-sharpcorner.com/UploadFile/a20beb/ienumerable-vs-iqueryable-in-linq/)
 | [MVC Routing](https://stackoverflow.com/questions/25134587/how-does-iis-server-identify-that-request-is-mvc-request)
+## Thread Pool
+The cost of instantiating a managed thread is higher than reusing a free thread. In .NET, a thread pool is helpful to reuse the free threads. A thread pool is a collection of background threads.created by a system and are available to perform any task when required.
+
+When a program requires an extra thread, it is more efficient to use available free threads from a thread pool because it can save the cost of creating a thread. 
+And when a thread completes its execution, it can go back to the threadpool so other programs can reuse the same thread again.
+
+NET has implemented its own definition of thread pool through the ThreadPool class. It has a method, QueueUserWorkItem, which helps to queue the execution of available threads in a thread pool.
+
 ## Events
 An Event declaration adds a layer of abstraction and protection on the delegate instance. This protection prevents clients of the delegate from resetting the delegate and its invocation list and only allows adding or removing targets from the invocation list.
 ## IEnumerable & IQueryable
