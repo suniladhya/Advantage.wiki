@@ -4,6 +4,13 @@
 | [Abstract Class](http://csharp-video-tutorials.blogspot.com/2013/09/part-3-why-and-when-should-we-use.html)
 | [IEnumerable & IQueryable](https://www.c-sharpcorner.com/UploadFile/a20beb/ienumerable-vs-iqueryable-in-linq/)
 | [MVC Routing](https://stackoverflow.com/questions/25134587/how-does-iis-server-identify-that-request-is-mvc-request)
+| [SQL Locks](https://www.sqlshack.com/locking-sql-server/)
+## Update Lock and Exclusive [Lock](https://www.sqlshack.com/locking-sql-server/)
+
+When Exclusive Lock is on any processes no other lock can be placed on that row or table. Every other process have to wait till Exclusive Lock is complete its tasks.
+
+Update Lock is kind of Exclusive Lock except it can be placed on the row which already have Shared Lock on it. Update Lock reads the data of row which has Shared Lock, as soon as Update Lock is ready to change the data it converts itself to Exclusive Lock.
+
 ## Thread Pool
 The cost of instantiating a managed thread is higher than reusing a free thread. In .NET, a thread pool is helpful to reuse the free threads. A thread pool is a collection of background threads.created by a system and are available to perform any task when required.
 
