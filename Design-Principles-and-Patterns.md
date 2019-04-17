@@ -31,4 +31,15 @@ Design Patterns are the strategy to fix a certain problem. Hence irrespective of
 * Least Dependency.
 * Should have one specific purpose codes.<span style="color:red">**</span>
 
+## YAGNI
+* A principle of extreme programming (XP) 
+* Programmer should not add functionality until deemed necessary
+* No commented codes.
+* XP co-founder Ron Jeffries has written: "Always implement things when you actually need them, never when you just foresee that you need them.
+
+## DRY
+* Every piece of knowledge or logic must have a single, unambiguous representation within a system.
+* avoiding the repetition of any part of a system(testing, debugging, deployment)
+* Achieved by applying normalization to avoid redundancy
+
 
