@@ -8,3 +8,6 @@ As of now,I can say what I deserve at my level of experience.
 
 ** I believe company has their own standards to offer their prospect employee..
 
+Be ready with the best offer in hand and be cautious before saying yes.
+
+Quote a salary Amount rather than saying better. Better means same Amount.
