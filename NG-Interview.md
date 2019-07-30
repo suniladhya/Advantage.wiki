@@ -159,3 +159,6 @@ TS offers Arrow Functions (=>) which is an ES6 feature not supported by many bro
 TS is not the only alternative to JS, we have CoffeeScript, Dart(Google).
 
 Finally, it is like, TS makes life easier when compared to JS.
+
+## What is Reactive Programming
+## What is the View Child and Content Child. What is the Significance?
