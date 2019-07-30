@@ -2,6 +2,7 @@
 
 [OnInit OnDestroy](https://www.concretepage.com/angular-2/angular-2-4-oninit-and-ondestroy-example)
 
+The Life cycle methods are automatically invoked. Even if the corresponding interfaces are not implemented. 
 
 Angular creates it, renders it, creates and renders its children, checks it when its data-bound properties change, and destroys before removing from the DOM.
 Lifecycle hooks are provided in @Angular/core
