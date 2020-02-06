@@ -1,5 +1,5 @@
 var vs. let
-
+[Event bubling](https://dev.to/shimphillip/handing-javascript-events-efficiently-with-bubble-and-capture-4ha5)
 [Js Tut](https://www.tutorialrepublic.com/javascript-tutorial/javascript-event-listeners.php)
 
 [Toptal](https://www.toptal.com/javascript/interview-questions)
