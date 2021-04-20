@@ -10,4 +10,4 @@ We need to tell angular to load our root component through process called boot s
 7. They also provide Template resolution Environment.
 8. Appmoudule => To boot strap our component(App Component).
 9. Browser module in Angular Module 
-10.
+10. bootstrap:=> Start up component
