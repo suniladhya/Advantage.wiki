@@ -21,6 +21,14 @@ HTTP Header:
 * Content Negotiation : Based on the clients requerement, the server sends in the required format
 
 * 
+Get: Item
+Post: New Item => Status code Only
+Put: Update Item => Status Code Only
+Delete: Delete an Item => Status code only
+
+Model Binding: How Data comes to the Server
+Adding Model Validaion:
+eg. in coming Model -> []Required]
 
 
 
