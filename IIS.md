@@ -1,0 +1,1 @@
+https://community.flexera.com/t5/Data-Platform-Knowledge-Base/How-to-remediate-the-Slow-HTTP-Post-vulnerability-for-Flexera/ta-p/127953
