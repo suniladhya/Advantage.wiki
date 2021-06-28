@@ -1,9 +1,12 @@
-Hi I am sunil Kumar Adhya Currently woriking in so and so company as SSE.
-My day to day work involve Wroking with the Lead and and accomplishing the Task provided by him.
-I use to provide inputs to my lead which are some time taken into considerations, and some times rejected.
-Every Time It gets rjected, I get to know few new things from My Lead.
+Hi I am Sunil Kumar Adhya Currently working in so and so company as SSE.
+My day to day work involve Working with the Lead, BA, prioritising Tasks, & accomplishing the Task with the Team.
+I use to gather the requirements, discuss the solution.
+Some time the solutions are taken into considerations, and some times rejected.
+Every Time It gets rejected, I get to know technical aspects and its effect on the current architecture.
 
-As I am the Senior Resource I got to review the codes written by the Junior team member and correct that whenever there is a problem. 
+As I am the Senior Resource I got to review the codes written by the Junior team member and correct that whenever there is a problem.
+Based on the complexity,We plan the tasks assignment during the grooming call.
+
 We have kept few parameters while reviewing the code, Like KISSS Principle. Write whatever is readable on your screen. for Eg., 50 lines of coding standard in a method.
 No commenting.
 Method Name should Reveal its usability. No Comments for the same.
