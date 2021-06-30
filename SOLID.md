@@ -1,6 +1,10 @@
 [[1]](https://www.qfles.com/interview-question/solid-principles-interview-questions)
 
 SOLID is the Acronym of 5 principles in OOD.
+Goal:
+1. to standardize a project implementation
+2. improves understandable, flexible, and maintainable
+3. Promotes loose coupling
 
 S - Single Responsibility Principle
 O - Open Close Principle
