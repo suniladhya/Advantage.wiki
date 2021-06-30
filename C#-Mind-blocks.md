@@ -98,7 +98,7 @@ when tasks are independent of each other, than we can take advantage of ASYNC.
 ## Worker Thread..Thread.join()..Asynchronous Operation
 **Note:**_Asynchronous implementation is very easy with tasks, and async & await keywords._
 [1](http://csharp-video-tutorials.blogspot.com/2016/11/c-wait-for-thread-to-finish-without.html) 
-```
+```C#
 int characterCount = 0;
 
 private void btnProcessFile_Click(object sender, EventArgs e)
@@ -123,3 +123,21 @@ private void SetLabelTextProperty()
 }
 ```
 
+https://stackoverflow.com/questions/55984/what-is-the-difference-between-const-and-readonly-in-c
+
+Apart from the apparent difference of
+
+having to declare the value at the time of a definition for a const VS readonly values can be computed dynamically but need to be assigned before the constructor exits.. after that it is frozen.
+const's are implicitly static. You use a ClassName.ConstantName notation to access them.
+There is a subtle difference. Consider a class defined in AssemblyA.
+```C#
+public class Const_V_Readonly
+{
+  public const int I_CONST_VALUE = 2;
+  public readonly int I_RO_VALUE;
+  public Const_V_Readonly()
+  {
+     I_RO_VALUE = 3;
+  }
+}
+```
