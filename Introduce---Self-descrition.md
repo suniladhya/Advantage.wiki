@@ -31,12 +31,20 @@ Sometimes i don't have great attention to detail.Pros, let me execute a task fas
 Any Questions:
 
 May i know about the project here.
+
 It is a development project or a support project?
 
-What brought you to this company? what has been most challenging to you.
+What is the roles and responsibilities for the position?
 
+What brought you to this company? (Manger)
 
-How is the Hierarchy goes here?
+what has been most challenging to you.
+
+How is the Hierarchy goes here? (Manager)
+
 How is a normal day 2 day life in here.
 
 Ratio of testers to developers to program managers. 
+
+Style guides followed in the project?
+
