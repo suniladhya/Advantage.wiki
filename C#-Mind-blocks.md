@@ -91,6 +91,10 @@ private async void btn_click(object sender,EventArgs e){
  lbl.Text = count.ToString() + "Character..";
 }
 ```
+When ever any operation is performed, A set of tasks are performed sequentially.
+
+when tasks are independent of each other, than we can take advantage of ASYNC. 
+
 ## Worker Thread..Thread.join()..Asynchronous Operation
 **Note:**_Asynchronous implementation is very easy with tasks, and async & await keywords._
 [1](http://csharp-video-tutorials.blogspot.com/2016/11/c-wait-for-thread-to-finish-without.html) 
