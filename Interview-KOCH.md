@@ -1,9 +1,17 @@
-1. GitLab pipeline
-2. App settings
-3. Asyn Await when there is blocking sequence of tasks
-4. Authorization authentication in Web API
-5.  
-2. Problem statement
+01. GitLab pipeline
+02. App settings
+03. Asyn Await when there is blocking sequence of tasks
+04. Authorization authentication in Web API
+05. Fetch pull difference
+06. Merge Rebase differenc
+07. Generic & collection
+08. repository pattern
+09. Solid Principle
+10. Docker command
+11. Docker image vs container
+12. Docker vm vs normal vm
+13. Can Net4.5 be hosted in the docker
+14. Problem statement
 
 ```
 Given an array of integers (unorder array) find the length of the longest subsequence such that elements in the subsequence are consecutive integers. The consecutive numbers can be in any order.
