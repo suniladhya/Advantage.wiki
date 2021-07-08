@@ -50,3 +50,5 @@ Style guides followed in the project?
 
 Do you have any suggestion for me, for my improvement.
 
+Do you work in a Agile Environment
+
