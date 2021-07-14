@@ -1,3 +1,19 @@
+### Overall Experience
+I am working as an Individual Contributor in So and so Company. I have a overall experience of 7 years in Multiple domains. I have worked in start-up along with Product and service based MNC. Mostly my day to day activity involves Development, Code Review, prioritising the Backlogs, Communication with the stack holders.
+
+I work in 4-Week Sprint agile environment. The product I work is Chemical intelligence which is into pharmaceutical domain. It facilitates the Bauyers and sellers of the chemical manufacturing company to Identify the resource. 
+
+The Product consists of two portal - Back Office and Client Portal.
+
+A dedicated Team with pharmaceutical domain knowledge, loads data from multiple sources using Back-Office. The data are procured from multiple sources like 3rd party companies, Survey. The team validates and load the data according to the client requirement.
+
+The client portal has 4 modules and based upon the subscription, the user have access to data.
+
+Architecture:
+
+
+
+
 ### What is Business Insurance
 Business insurance coverage protects businesses from losses due to events that may occur during the normal course of business. There are many types of insurance for businesses including coverage for property damage, legal liability and employee-related risks. Companies evaluate their insurance needs based on potential risks, which can vary depending on the type of environment in which the company operates.
 
