@@ -72,3 +72,10 @@ The Above Code can be embedded to a custom Middleware.
 * App.UseWhen() can be used to call the subsequent Run()
 
 ![Microsoft Image](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/index/_static/middleware-pipeline.svg?view=aspnetcore-5.0)
+
+## Filters
+Allow code to run before or after request processing pipelines
+Built in Filters: Authorization, Response caching
+
+Custom filters can be used for cost cutting, logging
+
