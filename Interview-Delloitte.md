@@ -14,3 +14,7 @@
 * Bundling and minification
 * Private Interface
 * Object Oriented programming
+* Async Await
+* Threading
+* .NET Core over .NET Framework
+
