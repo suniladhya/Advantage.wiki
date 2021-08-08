@@ -13,3 +13,4 @@
 * filters
 * Bundling and minification
 * Private Interface
+* Object Oriented programming
