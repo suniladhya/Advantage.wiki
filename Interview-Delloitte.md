@@ -11,3 +11,4 @@ singleton
 mvc pipline
 controller to controller communication
 filters
+Bundling and minification
