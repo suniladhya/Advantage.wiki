@@ -17,4 +17,4 @@
 * Async Await
 * Threading
 * .NET Core over .NET Framework
-
+* CQRS Attack Prevention
