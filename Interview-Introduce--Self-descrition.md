@@ -1,9 +1,6 @@
 Hi I am Sunil Kumar Adhya Currently working in so and so company as SSE.
 My day to day work involve Working with the Lead, BA, prioritising Tasks, & accomplishing the Task with the Team.
 I use to gather the requirements, discuss the solution.
-Some time the solutions are taken into considerations, and some times rejected.
-Every Time It gets rejected, I get to know technical aspects and its effect on the current architecture.
-
 As I am the Senior Resource I got to review the codes written by the Junior team member and correct that whenever there is a problem.
 Based on the complexity,We plan the tasks assignment during the grooming call.
 
