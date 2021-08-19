@@ -49,3 +49,8 @@ Do you have any suggestion for me, for my improvement.
 
 Do you work in a Agile Environment
 
+The project is in the cloud infrastructure like Azure/ AWS?
+
+What are the scope of upgrading the project technology in the Organisation?
+
+
