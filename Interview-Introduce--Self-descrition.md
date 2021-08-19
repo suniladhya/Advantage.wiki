@@ -53,4 +53,8 @@ The project is in the cloud infrastructure like Azure/ AWS?
 
 What are the scope of upgrading the project technology in the Organisation?
 
+# What is the Current Technology used by the Project?
+
+# Is there any foreign opportunity?
+
 
