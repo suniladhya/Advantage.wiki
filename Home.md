@@ -1,7 +1,11 @@
 ### Overall Experience
-I am working as an Individual Contributor in So and so Company. I have a overall experience of 7 years in Multiple domains. I have worked in start-up along with Product and service based MNC. Mostly my day to day activity involves Development, Code Review, prioritising the Backlogs, Communication with the stack holders.
+I am working as an Individual Contributor in So and so Company.
+I have a overall experience of 7 years in Multiple domains(like Insurance, Health, RPA) mostly involved in product development. 
+I have worked in start-up along with Product and service based MNC. 
+Mostly my day to day activity involves Development, Code Review, prioritising tasks in Backlogs, Communication with the stack holders.
 
-I work in 4-Week Sprint agile environment. The product I work is Chemical intelligence which is into pharmaceutical domain. It facilitates the Bauyers and sellers of the chemical manufacturing company to Identify the resource. 
+I work in 4-Week Sprint agile environment. The product I work is Chemical intelligence which is into pharmaceutical domain. It facilitates the Buyers and sellers of the chemical manufacturing company to Identify the resource.
+The technology stack involves .Net stack technology like C#, SQL server, Angular, REST API, 
 
 The Product consists of two portal - Back Office and Client Portal.
 
