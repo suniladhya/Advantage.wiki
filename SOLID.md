@@ -14,9 +14,15 @@ D - Dependency Inversion Principle
 
 1. Describe the Single Responsibility Principle (SRP).[1]()
 
-In Object Oriented Programming, Single Responsibility (SRP) ensures that every module or class should be responsible for single functionality supported by software system. In other words, Every class should have one and only reason to change it.
+In Object Oriented Programming, Single Responsibility (SRP) ensures that every module or class should be responsible for single functionality supported by software system. In other words.
+
+Every Module (class) should have one and only reason to change it.
 For example, In ASP.NET MVC HomeController class should be responsible related to Home Page functionality of software system.
 
+Single purpose => loose coupling
+
+eg. The Higher depends upon other modules for related or additional functionality.
+ 
 2. Software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification”.[1](https://www.c-sharpcorner.com/UploadFile/pranayamr/open-close-principle/)
 ```
 Public class SavingAccount  
