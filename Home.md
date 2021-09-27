@@ -1,19 +1,26 @@
-### Overall Experience
-I am working as an Individual Contributor in So and so Company.
-I have a overall experience of 7 years in Multiple domains(like Insurance, Health, RPA) mostly involved in product development. 
-I have worked in start-up along with Product and service based MNC. 
+## Overall Experience
+I am working as an Individual Contributor in STG Labs.
+
+I have an overall experience of 7 years in Multiple domains(like Insurance, Health, RPA, LMS) mostly in to product development.
 Mostly my day to day activity involves Development, Code Review, prioritising tasks in Backlogs, Communication with the stack holders.
 
-I work in 4-Week Sprint agile environment. The product I work is Chemical intelligence which is into pharmaceutical domain. It facilitates the Buyers and sellers of the chemical manufacturing company to Identify the resource.
-The technology stack involves .Net stack technology like C#, SQL server, Angular, REST API, 
+I work in 4-Week Sprint agile environment. The product I work is an integrated conference technology platform. My work revolves around multiple modules & products related to events.
 
+In a nutshell, Product Launch events, Conferences & Medical Science Seminar organisers are the primary users of the Product. 
+
+The technology stack involves .Net stack technology like C#, SQL server, Angular, REST API. 
+
+
+## Architecture
+
+## Chemical Intelligence
+Chemical intelligence which is into pharmaceutical domain. It facilitates the Buyers and sellers of the chemical manufacturing company to Identify the resource.
 The Product consists of two portal - Back Office and Client Portal.
 
 A dedicated Team with pharmaceutical domain knowledge, loads data from multiple sources using Back-Office. The data are procured from multiple sources like 3rd party companies, Survey. The team validates and load the data according to the client requirement.
 
 The client portal has 4 modules and based upon the subscription, the user have access to data.
 
-Architecture:
 
 
 
