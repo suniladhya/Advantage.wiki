@@ -100,5 +100,11 @@ Execute(){
 }
 ```
  
+User Defined Exception
+
+Throw and Throw ex
+
+
+
 
 Multiple exception Handlers in Web API
