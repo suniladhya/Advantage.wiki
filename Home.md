@@ -17,7 +17,7 @@ The technology stack involves .Net stack technology like C#, SQL server, Angular
 Chemical intelligence which is into pharmaceutical domain. It facilitates the Buyers and sellers of the chemical manufacturing company to Identify the resource.
 The Product consists of two portal - Back Office and Client Portal.
 
-A dedicated Team with pharmaceutical domain knowledge, loads data from multiple sources using Back-Office. The data are procured from multiple sources like 3rd party companies, Survey. The team validates and load the data according to the client requirement.
+A dedicated Team with pharmaceutical domain knowledge, performs data validation prior loading the data using Back-Office. The data are procured from multiple sources like 3rd party companies & Surveys. The team validates and load the data according to the client requirement.
 
 The client portal has 4 modules and based upon the subscription, the user have access to data.
 
