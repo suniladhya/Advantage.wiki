@@ -8,16 +8,21 @@ I work in a 4-Week Sprint agile environment. The product I work on is an integra
 
 In a nutshell, Product Launch events, Conferences & Medical Science Seminar organizers are the primary users of the Product. 
 
-The technology stack involves .Net stack technology like C#, SQL Server, Angular, and REST API. 
+The technology stack involves C#, SQL Server, Angular, and REST API.  (.Net track technology)
 
 
 ## Architecture
 
 ## Eventscribe
-Eventscribe, which is into event Tech domain. It facilitates the customer and sellers of the chemical manufacturing company to Identify the resource.
-The Product consists of two portal - Back Office and Client Portal.
+Eventscribe, which is into the event Tech domain. It facilitates the event organizers to focus on the event and to define credits/ certificates for the attendees. The product takes care of all the advertising, reservations, Learning platform, logistics involved during the course of an event.
 
-A dedicated Team with pharmaceutical domain knowledge, performs data validation prior loading the data using Back-Office. The data are procured from multiple sources like 3rd party companies & Surveys. The team validates and load the data according to the client requirement.
+A dedicated team with event tech domain knowledge performs the analyzing the resources involved with the help of the portal. And simultaneously, the speakers and attendees utilize the portal for their activities. Post-event the attendees are awarded acknowledgments in the form of certificates/ credits, which are needed for their academic and professional growth.
+
+
+the customer and sellers of the chemical manufacturing company to Identify the resource.
+The Product consists of two portals - Back Office and Client Portal.
+
+A dedicated Team with pharmaceutical domain knowledge performs data validation prior loading the data using Back-Office. The data are procured from multiple sources like 3rd party companies & Surveys. The team validates and load the data according to the client requirement.
 
 The client portal has 4 modules and based upon the subscription, the user have access to data.
 
