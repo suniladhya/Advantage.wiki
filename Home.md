@@ -1,20 +1,26 @@
 ## Overall Experience
 I am working as an Individual Contributor in STG Labs.
 
-I have an overall experience of 7 years in Multiple domains(like Insurance, Health, RPA, and LMS) mostly in to product development.
-Mostly my day-to-day activity involves Development, Code Review, prioritizing tasks in Backlogs, and Communication with the stack holders.
+I have an overall experience of 7 years in Multiple domains(like Insurance, Health, RPA, and LMS) mostly in product development.
+And my day-to-day activity involves Development, Code Review, prioritizing tasks in Backlogs, and Communication with the stakeholders.
 
-I work in a 4-Week Sprint agile environment. The product I work on is an integrated conference technology platform. My work revolves around multiple modules & products related to events.
+I work in a 2-Week agile Sprint environment. The product I work on is an integrated conference technology platform. My work revolves around multiple modules & products related to events.
 
-In a nutshell, Product Launch events, Conferences & Medical Science Seminar organizers are the primary users of the Product. 
+Technically, I am exposed to a wider spectrum of technology. As the API Involves the older .Net Platform codes and Javascript as well.
+currently, I am developing the API Endpoints for the Mobile Application.
 
-The technology stack involves C#, SQL Server, Angular, and REST API.  (.Net track technology)
+Challenges and learning:
+1. Struct usage
+2. Support for XML and JSON
+
+
+The technology stack involves C#, SQL Server, REST API, and Angular  (.Net track technology)
 
 
 ## Architecture
 
 ## Eventscribe
-Eventscribe, which is into the event Tech domain. It facilitates the event organizers to focus on the event and to define credits/ certificates for the attendees. The product takes care of all the advertising, reservations, Learning platform, logistics involved during the course of an event.
+Eventscribe, which is in the event Tech domain. It facilitates the event organizers to focus on the event and to define credits/ certificates for the attendees. The product takes care of all the advertising, reservations, Learning platform, logistics involved during the course of an event.
 
 A dedicated team with event tech domain knowledge performs the analyzing the resources involved with the help of the portal. And simultaneously, the speakers and attendees utilize the portal for their activities. Post-event the attendees are awarded acknowledgments in the form of certificates/ credits, which are needed for their academic and professional growth.
 
@@ -35,7 +41,7 @@ Business insurance coverage protects businesses from losses due to events that m
 
 
 ### BREAKING DOWN Business Insurance
-It is especially important for small business owners to carefully consider and evaluate their business insurance needs because they may have more personal financial exposure in the event of loss. If a business owner does not feel he or she has the ability to effectively assess business risk and the need for coverage, they should work with a reputable, experienced and licensed insurance broker. You can obtain a list of licensed agents in your state through your state's department of insurance or the National Association of Insurance Commissioners.
+It is especially important for small business owners to carefully consider and evaluate their business insurance needs because they may have more personal financial exposure in the event of a loss. If a business owner does not feel he or she has the ability to effectively assess business risk and the need for coverage, they should work with a reputable, experienced, and licensed insurance broker. You can obtain a list of licensed agents in your state through your state's department of insurance or the National Association of Insurance Commissioners.
 
 
 ### Several types of business insurance that small business owners might consider:
@@ -44,7 +50,7 @@ Professional Liability Insurance
 Professional liability insurance insures against negligence claims that result from mistakes or failure to perform. There is no one-size-fits-all professional liability coverage. Each industry has its own unique concerns that should be addressed.
 
 ### Property Insurance
-Property insurance covers equipment, signage, inventory and furniture in the event of a fire, storm or theft. However, it doesn't cover mass-destruction events like floods and earthquakes. If your area is at risk for these issues, you'll need a separate policy.
+Property insurance covers equipment, signage, inventory, and furniture in the event of a fire, storm, or theft. However, it doesn't cover mass-destruction events like floods and earthquakes. If your area is at risk for these issues, you'll need a separate policy.
 
 ### Home-Based Businesses
 Homeowner’s policies don’t cover home-based businesses like commercial property insurance covers businesses. If you're operating a home-based business, inquire about additional coverage for equipment and inventory.
