@@ -1,17 +1,17 @@
 ## Overall Experience
 I am working as an Individual Contributor in STG Labs.
 
-I have an overall experience of 7 years in Multiple domains(like Insurance, Health, RPA, and LMS) mostly in product development.
+I have an overall 7+ years of experience in Multiple domains(like Insurance, RPA, Health, and LMS) mostly in product development.
 And my day-to-day activity involves Development, Code Review, prioritizing tasks in Backlogs, and Communication with the stakeholders.
 
 I work in a 2-Week agile Sprint environment. The product I work on is an integrated conference technology platform. My work revolves around multiple modules & products related to events.
 
-Technically, I am exposed to a wider spectrum of technology. As the API Involves the older .Net Platform codes and Javascript as well.
+Technically, I am exposed to a wider spectrum of programming languages. As the API Involves the older .Net Platform codes and Javascript as well.
 currently, I am developing the API Endpoints for the Mobile Application.
 
 Challenges and learning:
 1. Struct usage
-2. Support for XML and JSON
+2. Support for XML and JSON (older version compatibility)
 
 
 The technology stack involves C#, SQL Server, REST API, and Angular  (.Net track technology)
