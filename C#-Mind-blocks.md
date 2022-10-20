@@ -5,6 +5,11 @@
 | [IEnumerable & IQueryable](https://www.c-sharpcorner.com/UploadFile/a20beb/ienumerable-vs-iqueryable-in-linq/)
 | [MVC Routing](https://stackoverflow.com/questions/25134587/how-does-iis-server-identify-that-request-is-mvc-request)
 | [SQL Locks](https://www.sqlshack.com/locking-sql-server/)
+## Interface
+Interface is like a class but has no implementation. It only contains definitions of events, methods and properties.
+* Standardisation of vocabulary (uniformity across projects even when multiple developer work in parallel)
+* Decoupling
+
 ## Update Lock and Exclusive [Lock](https://www.sqlshack.com/locking-sql-server/)
 
 When Exclusive Lock is on any processes no other lock can be placed on that row or table. Every other process have to wait till Exclusive Lock is complete its tasks.
