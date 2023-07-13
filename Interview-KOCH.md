@@ -73,6 +73,66 @@ public class MergeNames
     }
 }
 ```
+Problem statement
+```
+/*The following program maps PersonDTO to Person class.
+As you could see, the IsMinor property of Person is not set.
+Please add configuration to Automapper to set IsMinor to true if age <= 18 and set false otherwise.*/
 
+using AutoMapper;
+using System;
 
+class Program
+{
+    static void Main()
+    {
+        // Setup AutoMapper configuration
+        var config = new MapperConfiguration(cfg =>
+        {
+            cfg.CreateMap<PersonDto, Person>().ForMember(dest => dest.IsMinor, 
+                   opt => opt.MapFrom
+                   (src => src.Age >= 18? false: true));                
+        });
+
+        // Create mapper instance
+        var mapper = new Mapper(config);
+
+        // Create a person DTO
+        var personDto = new PersonDto { Name = "John Doe", Age = 20 };
+
+        // Map the person DTO to a person object
+        var person = mapper.Map<PersonDto, Person>(personDto);
+
+        // Print the mapped person details
+        Console.WriteLine("Name: {0}", person.Name);
+        Console.WriteLine("Age: {0}", person.Age);
+        Console.WriteLine("Is Minor: {0}", person.IsMinor);
+    }
+}
+
+class Person
+{
+    public string Name { get; set; }
+    public int Age { get; set; }
+    public bool IsMinor { get; set; }
+}
+
+class PersonDto
+{
+    public string Name { get; set; }
+    public int Age { get; set; }
+	
+}
+```
+
+1. Angular - subject behaviour
+2. Angular - Parent child communication
+3. Angular - component to component communication
+4. Angular - Promises and observables
+
+1. inheritance - parent reference child object  -> inherited method invoked
+2. network layer authentication -> How the credentials are protected
+3. JWT authentication works - (How, )
+4. Open API
+5. 
 
