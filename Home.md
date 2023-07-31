@@ -23,7 +23,8 @@ The technology stack involves C#, SQL Server, REST API, and Angular  (.Net track
 3. Working hours timings
 4. How is Agile Managed - 5Points= 30 hrs -  60% dev, 40% Testing
 5. How many environments are used to verify the product prior to deployment
-
+6. What are the challenges faced by the current employee working in a similar position? How can this be mitigated?
+7. Attrition Rate
 
 ## Architecture
 
