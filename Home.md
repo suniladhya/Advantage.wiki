@@ -16,11 +16,13 @@ Challenges and learning:
 
 The technology stack involves C#, SQL Server, REST API, and Angular  (.Net track technology)
 
+# Ask the interviewer
+
 1. What is the release cycle of the product
 2. How many members in the team 
 3. Working hours timings
 4. How is Agile Managed - 5Points= 30 hrs -  60% dev, 40% Testing
-5. How many environments are used to verify the product prior deployment
+5. How many environments are used to verify the product prior to deployment
 
 
 ## Architecture
