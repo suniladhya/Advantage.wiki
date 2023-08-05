@@ -25,6 +25,8 @@ The technology stack involves C#, SQL Server, REST API, and Angular  (.Net track
 5. How many environments are used to verify the product prior to deployment
 6. What are the challenges faced by the current employee working in a similar position? How can this be mitigated?
 7. Attrition Rate
+8. What are the skills required to excel in the position
+9. What are the challenges faced by the past employees in this position
 
 ## Architecture
 
