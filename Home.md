@@ -1,7 +1,7 @@
 ## Overall Experience
-I am working as an Individual Contributor in STG Labs.
+I am working as an Individual Contributor in Planview.
 
-I have an overall 7+ years of experience in Multiple domains(like Insurance, RPA, Health, and LMS) mostly in product development.
+I have an overall 9+ years of experience in Multiple domains(like Insurance, RPA, Health, LMS, and portfolio management) mostly in product development.
 And my day-to-day activity involves Development, Code Review, prioritizing tasks in Backlogs, and Communication with the stakeholders.
 
 I work in a 2-Week agile Sprint environment. The product I work on is an integrated conference technology platform. My work revolves around multiple modules & products related to events.
@@ -20,13 +20,17 @@ The technology stack involves C#, SQL Server, REST API, and Angular  (.Net track
 
 1. What is the release cycle of the product
 2. How many members in the team 
-3. Working hours timings
+3. Working hours timings?
 4. How is Agile Managed - 5Points= 30 hrs -  60% dev, 40% Testing
 5. How many environments are used to verify the product prior to deployment
 6. What are the challenges faced by the current employee working in a similar position? How can this be mitigated?
 7. Attrition Rate
 8. What are the skills required to excel in the position
 9. What are the challenges faced by the past employees in this position
+10. Are you hiring me for a specific role for an ongoing development product? (or ino a talent pool)
+11. How old is the team? Is it newly setup?
+
+
 
 ## Architecture
 
