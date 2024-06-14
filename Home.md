@@ -1,3 +1,32 @@
+Day #1
+Clarify your role by creating a complete list of your responsibilities, objectives, projects, and tasks.
+
+During your next 1-on-1, review your role with your manager to get as clear as possible about what your full role entails.
+
+Uncover the type of work that’s most energizing and enjoyable to you. Assess each item by the energizing levels.
+
+Then share your results with your manager to maximize energizing work. Your results will be kept private until you decide to share them with your manager.
+
+Uncover the type of work that’s most energizing and enjoyable to you. Assess each item by the energizing levels.
+
+Then share your results with your manager to maximize energizing work. Your results will be kept private until you decide to share them with your manager.
+
+Energizing activities
+This type of work is highly enjoyable and energizing. It represents my unique abilities.
+Somewhat energizing activities
+This type of work is somewhat enjoyable. I excel at this type of work, but would prefer to do less of it.
+Somewhat de-energizing activities
+This type of work is less enjoyable. Others can do this work equally well.
+De-energizing activities
+This type of work is not enjoyable and depletes me of energy. Others can do this work better.
+
+(Naming de-energizing work takes courage! It creates space for you and your manager to have an honest conversation about opportunities to improve your role)
+
+
+Leverage your energizing responsibilities and top strengths at work. Click the Strengths tab to discover your top strengths, values, and passions.
+
+Once complete, you’ll use this information to design your strengths-based career!
+
 ## Overall Experience
 I am working as an Individual Contributor in Planview.
 
