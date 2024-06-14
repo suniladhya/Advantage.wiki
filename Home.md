@@ -1,4 +1,25 @@
 Day #1
+Role Clarity
+1. Review job description and responsibilities
+2. Add any missing responsibilities, projects or tasks
+3. Assess energizing levels for each item
+4. Share your results with your manager to maximize energizing work
+
+Strengths
+1. Discover your top strengths through strengths assessments
+2. Add your strengths and descriptions
+3. Identify your top 5 strengths
+4. Discover your values, passions, and interests
+5. Add hearts to values, passions, and interests you want to incorporate into your role
+
+Career Vision
+1. Review your top strengths, values, passions, and energizing work
+2. Use the vision board to ideate your future role (my ideal day, things I want to do more of, things I want to do less of)
+3. Reflect and explore your career goals
+4. Add aspirational role and description
+5. Share and review your work with your manager
+
+Share your results with your manager to maximize energizing work
 Clarify your role by creating a complete list of your responsibilities, objectives, projects, and tasks.
 
 During your next 1-on-1, review your role with your manager to get as clear as possible about what your full role entails.
@@ -26,6 +47,7 @@ This type of work is not enjoyable and depletes me of energy. Others can do this
 Leverage your energizing responsibilities and top strengths at work. Click the Strengths tab to discover your top strengths, values, and passions.
 
 Once complete, you’ll use this information to design your strengths-based career!
+
 
 ## Overall Experience
 I am working as an Individual Contributor in Planview.
