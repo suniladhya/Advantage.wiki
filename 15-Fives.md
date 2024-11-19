@@ -1,3 +1,8 @@
+find a Buddy
+1. Cofee buddy 
+2. Work subordinate
+The most voted-friendly person will be eligible to become a buddy.
+
 `How effective do you feel in your role? What do you need to become more effective?`
 
 1. I feel I am effective in my role. I can deliver within the estimated time.
